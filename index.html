@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Estilo de Filme Favorito</title>
+</head>
+<body>
+  <h1>Seleção de Estilo de Filme Favorito</h1>
+  <script>
+    const escolha = prompt(
+      "Escolha seu estilo de filme favorito:\n" +
+      "1 - Ação\n" +
+      "2 - Comédia\n" +
+      "3 - Drama\n" +
+      "4 - Terror\n" +
+      "5 - Ficção Científica\n" +
+      "6 - Romance"
+    );
+
+    let estilo;
+
+    switch (escolha) {
+      case "1": estilo = "Ação"; break;
+      case "2": estilo = "Comédia"; break;
+      case "3": estilo = "Drama"; break;
+      case "4": estilo = "Terror"; break;
+      case "5": estilo = "Ficção Científica"; break;
+      case "6": estilo = "Romance"; break;
+      default: estilo = "Opção inválida. Tente novamente."; break;
+    }
+
+    document.write(`<h2>Seu estilo de filme favorito é: ${estilo}</h2>`);
+  </script>
+</body>
+</html>
